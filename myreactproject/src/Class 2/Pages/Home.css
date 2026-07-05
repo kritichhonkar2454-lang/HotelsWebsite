@@ -1,0 +1,52 @@
+
+.main{
+  display: flex;
+  flex-direction: column;
+}
+.header{
+  
+  /* font-family: fantasy;
+  display: flex;
+  justify-content: space-evenly; */
+  background-image: url("./hotel3.png");
+  background-position: center;
+  /* opacity: 1; */
+  margin: 30px;
+  border-radius: 30px;
+  height: 800px;
+ 
+  
+
+  
+ 
+}
+h1{
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  padding: 10px;
+}
+.detail{
+ 
+  height: 100px;
+  
+  text-align: center;
+  align-items: center;
+  background-color: white;
+  box-shadow: 0px 0px 20px  #368c7c ;
+  font-family: fantasy;
+
+  
+  
+  /* background-color: aliceblue; */
+
+
+ 
+}
+.bookdiv{
+  /* border: 2px solid black; */
+  height: 50px;
+  box-shadow: 0px 20px 0px  #368c7c ;
+
+  /* margin-top: 30px; */
+  /* border-radius: 30px; */
+}
+
