@@ -103,7 +103,7 @@ export function Product({all,id,name,thumbnail,des,location,rating,price}){
           <h3>Price: {price}</h3>
 
         </div>
-        <div><button onClick={()=>dispatch(addToWish(all))
+        <div className="wishlist"><button onClick={()=>dispatch(addToWish(all))
         }>Add to wishlist</button></div>
       </div>
     </div>

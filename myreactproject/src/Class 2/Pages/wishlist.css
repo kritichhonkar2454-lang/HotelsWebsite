@@ -1,0 +1,36 @@
+.wishlistmaindiv{
+ 
+  display: flex;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+  /* border: 2px solid black; */
+}
+.wishlistdiv{
+  /* border: 2px solid black; */
+  padding: 20px;
+  height: 400px;
+  margin: 20px;
+  border-radius: 20px;
+  box-shadow: 0px 0px 10px #368c7c;
+}
+.wishlistimage{
+  height: 300px;
+  width: 400px;
+  border-radius: 20px;
+  
+
+}
+.wishdetaildiv{
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+.removewish{
+  font-size:15px;
+  padding: 8px;
+  border-radius: 0px 15px 0px 15px;
+  border: none;
+  background-color: #368c7c ;
+  color: white;
+}

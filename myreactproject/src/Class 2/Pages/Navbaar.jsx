@@ -11,7 +11,7 @@ export default function Navbaar(){
   return(
     <div className="navbaardiv">
       <img src={hotel} onClick={()=>{navigate("/")}}></img>
-      <input className="searchbox" type="search" value="search"/>
+      <input className="searchbox" type="search" placeholder="search"/>
       <div className="links">
         <div className="link"><Link to="/First">ALL hotels</Link></div>
         <div className="link"><Link to="/wishlist">Wishlist <span style={{backgroundColor:"white", padding:"4px",borderRadius:"40px",color:"black",marginLeft:"5px"}}>{data.length}</span></Link></div>
