@@ -1,21 +1,24 @@
 import { createSlice } from '@reduxjs/toolkit';
+import { useReducer } from 'react';
 
 
 
-const initialState = {
-  value: [],
-};
+const initialState = {value: []
+}
 
 export const WishlistSlice = createSlice({
   name:"wishlist",
   initialState,
-  reducers: {
-    
+  reducers:{
+    addToWish(state,action){
+      state.value.push(action.payload)
+      
+    }
   }
+  
   
 })
 
 // Action creators are generated for each case reducer function
-export const { } = WishlistSlice.actions
-
+export const { addToWish } = WishlistSlice.actions
 export default WishlistSlice.reducer

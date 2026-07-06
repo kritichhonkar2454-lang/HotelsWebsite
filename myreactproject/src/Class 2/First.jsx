@@ -2,6 +2,9 @@
 import { useEffect, useState } from "react"
 import "./Hotel.css";
 import { useNavigate } from "react-router-dom";
+import { useDispatch } from "react-redux";
+import { addToWish } from "../slicer/WishlistSlicer";
+
 
 
 
@@ -33,7 +36,7 @@ export default function HandleHotel(){
       <>
       <div>{
         data.map((el)=>(
-          <Product id={el.id} name={el.name} thumbnail={el.thumbnail} des={el.description} location={el.location} rating={el.rating} price={el.price}/>
+          <Product all={el} id={el.id} name={el.name} thumbnail={el.thumbnail} des={el.description} location={el.location} rating={el.rating} price={el.price}/>
 
         ))
         }
@@ -73,12 +76,15 @@ export default function HandleHotel(){
     )
     
   }
-export function Product({id,name,thumbnail,des,location,rating,price}){
+export function Product({all,id,name,thumbnail,des,location,rating,price}){
   const navigate = useNavigate();
 
   function todetail(id){
     navigate(`/Hoteldetail/${id}`)
+
+
   }
+  let dispatch = useDispatch()
   return(
     <div className="maindiv">
       <div onClick={()=>{todetail(id)}}>
@@ -97,6 +103,8 @@ export function Product({id,name,thumbnail,des,location,rating,price}){
           <h3>Price: {price}</h3>
 
         </div>
+        <div><button onClick={()=>dispatch(addToWish(all))
+        }>Add to wishlist</button></div>
       </div>
     </div>
     )

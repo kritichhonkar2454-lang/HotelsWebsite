@@ -5,7 +5,7 @@ import { useNavigate } from "react-router-dom";
 import {useSelector} from 'react-redux'
 export default function Navbaar(){
   const navigate = useNavigate();
-  const data = useSelector((state)=>{state.wishlist})
+  const data = useSelector((state)=>state.wishlist.value)
   console.log(data)
 
   return(
@@ -14,7 +14,7 @@ export default function Navbaar(){
       <input className="searchbox" type="search" value="search"/>
       <div className="links">
         <div className="link"><Link to="/First">ALL hotels</Link></div>
-        <div className="link"><Link to="/wishlist">Wishlist</Link></div>
+        <div className="link"><Link to="/wishlist">Wishlist <span style={{backgroundColor:"white", padding:"4px",borderRadius:"40px",color:"black",marginLeft:"5px"}}>{data.length}</span></Link></div>
         <div className="link"> <Link to="/contact">Contact</Link></div>
         
       </div>
