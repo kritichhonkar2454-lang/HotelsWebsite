@@ -5,12 +5,9 @@
 }
 .header{
   
-  /* font-family: fantasy;
-  display: flex;
-  justify-content: space-evenly; */
+  
   background-image: url("./hotel3.png");
   background-position: center;
-  /* opacity: 1; */
   margin: 30px;
   border-radius: 30px;
   height: 800px;
@@ -33,20 +30,86 @@ h1{
   background-color: white;
   box-shadow: 0px 0px 20px  #368c7c ;
   font-family: fantasy;
-
-  
-  
-  /* background-color: aliceblue; */
-
-
- 
 }
 .bookdiv{
-  /* border: 2px solid black; */
-  height: 50px;
-  box-shadow: 0px 20px 0px  #368c7c ;
+ 
+  height: 90px;
+  box-shadow: 0px 20px 0px   #368c7c ;
 
-  /* margin-top: 30px; */
-  /* border-radius: 30px; */
+}
+.guestdiv{
+  display: flex;
+  height: 35px;
+  background-color: #368c7c;
+  color: white;
+  font-size: 17px;
+  border-top: 1px solid white;
+  border-bottom: 1px solid white;
+  padding: 10px;
+  justify-content: space-evenly;
+  align-items: center;
+   font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+ 
+  
+}
+.inputbox{
+  display: flex;
+  justify-content: center;
+  
+  height: 50px;
+  margin-top: 20px;
+
+}
+.inputbutton{
+  height: 50px;
+  width: 250px;
+  text-align: center;
+  border: none;
+  background-color: #368c7c;
+  color: white;
+  font-size: 17px;
+ 
+  font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+ 
+  border-right: 1px solid white;
+  border-left: 1px solid white;
+ 
 }
 
+.inputbutton:hover{
+  background-color: #46c9b1;
+}
+
+.inputbutton::placeholder {
+  color: white;
+  opacity: 1;
+}
+
+#submit{
+  background-color: #eb3a3a;
+}
+.guestincrease{
+  display: flex;
+  justify-content: space-evenly;
+  width: 100px;
+  
+}
+.deleteaddbutton{
+  height: 50px;
+  width: 115px;
+  background-color: #368c7c;
+  color: white;
+  border: none;
+ 
+}
+
+.guestdiv:hover{
+  background-color: #46c9b1;
+}
+.plusMinusbutton{
+  
+  height: 30px;
+  width: 30px;
+  font-size: 20px;
+ 
+}
