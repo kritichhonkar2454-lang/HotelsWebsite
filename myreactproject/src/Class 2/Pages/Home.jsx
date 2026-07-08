@@ -58,7 +58,7 @@ export default function Home(){
                 <div className="guestdiv"
                 key={index}
                 >
-                <h3>Rooms{index+1}</h3>
+                <h3>Room {index+1}</h3>
                 <div className="guestincrease"> 
               <button className="plusMinusbutton" disabled={(addroombox[index].guest)<2}onClick={()=>{
                 const updateroom=[...addroombox]
